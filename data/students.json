@@ -1,0 +1,16 @@
+[
+    {
+        "student_id": "51",
+        "name": "Dhairya Dholakia",
+        "age": "21",
+        "grade": "A",
+        "email": "dad@gmail.com"
+    },
+    {
+        "student_id": "01",
+        "name": "Tony Stark",
+        "age": "65",
+        "grade": "A",
+        "email": "ts@gmail.com"
+    }
+]
